@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.jarvis.mobil'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.jarvis.mobil"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
